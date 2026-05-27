@@ -1,0 +1,114 @@
+2026-05-26 20:49:58,478 - ERROR - Customer ID must be greater than zero
+2026-05-26 20:49:58,481 - ERROR - Customer name cannot be empty
+2026-05-26 20:49:58,481 - INFO - Reservation confirmed for Melissa
+2026-05-26 20:49:58,481 - INFO - Reservation process finished
+2026-05-26 20:49:58,482 - INFO - Reservation confirmed for Juan
+2026-05-26 20:49:58,482 - INFO - Reservation process finished
+2026-05-26 20:49:58,486 - INFO - Reservation confirmed for Melissa
+2026-05-26 20:49:58,486 - INFO - Reservation process finished
+2026-05-26 20:49:58,494 - ERROR - Hours must be greater than zero
+2026-05-26 20:49:58,494 - ERROR - Reservation error: Invalid duration
+2026-05-26 20:49:58,495 - INFO - Reservation process finished
+2026-05-26 20:49:58,530 - ERROR - Error processing reservation
+2026-05-26 21:06:23,220 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:06:23,221 - ERROR - Customer name cannot be empty
+2026-05-26 21:06:23,221 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:06:23,222 - INFO - Reservation process finished
+2026-05-26 21:06:23,222 - INFO - Reservation confirmed for Juan
+2026-05-26 21:06:23,222 - INFO - Reservation process finished
+2026-05-26 21:06:23,222 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:06:23,222 - INFO - Reservation process finished
+2026-05-26 21:06:23,223 - ERROR - Hours must be greater than zero
+2026-05-26 21:06:23,223 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:06:23,223 - INFO - Reservation process finished
+2026-05-26 21:06:23,224 - ERROR - Error processing reservation
+2026-05-26 21:08:26,440 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:08:26,441 - ERROR - Customer name cannot be empty
+2026-05-26 21:08:26,441 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:08:26,441 - INFO - Reservation process finished
+2026-05-26 21:08:26,442 - INFO - Reservation confirmed for Juan
+2026-05-26 21:08:26,442 - INFO - Reservation process finished
+2026-05-26 21:08:26,442 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:08:26,442 - INFO - Reservation process finished
+2026-05-26 21:08:26,442 - ERROR - Hours must be greater than zero
+2026-05-26 21:08:26,443 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:08:26,443 - INFO - Reservation process finished
+2026-05-26 21:08:26,443 - ERROR - Error processing reservation
+2026-05-26 21:10:13,471 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:10:13,471 - ERROR - Customer name cannot be empty
+2026-05-26 21:10:13,472 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:10:13,472 - INFO - Reservation process finished
+2026-05-26 21:10:13,472 - INFO - Reservation confirmed for Juan
+2026-05-26 21:10:13,472 - INFO - Reservation process finished
+2026-05-26 21:10:13,473 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:10:13,473 - INFO - Reservation process finished
+2026-05-26 21:10:13,473 - ERROR - Hours must be greater than zero
+2026-05-26 21:10:13,473 - ERROR - Days must be greater than zero
+2026-05-26 21:10:13,474 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:10:13,474 - INFO - Reservation process finished
+2026-05-26 21:10:13,474 - ERROR - Error processing reservation
+2026-05-26 21:16:22,928 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:16:22,929 - ERROR - Customer name cannot be empty
+2026-05-26 21:16:22,929 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:16:22,929 - INFO - Reservation process finished
+2026-05-26 21:16:22,930 - INFO - Reservation confirmed for Juan
+2026-05-26 21:16:22,930 - INFO - Reservation process finished
+2026-05-26 21:16:22,930 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:16:22,930 - INFO - Reservation process finished
+2026-05-26 21:16:22,931 - ERROR - Hours must be greater than zero
+2026-05-26 21:16:22,931 - ERROR - Days must be greater than zero
+2026-05-26 21:16:22,931 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:16:22,932 - INFO - Reservation process finished
+2026-05-26 21:16:22,932 - ERROR - Error processing reservation
+2026-05-26 21:33:33,391 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:33:33,392 - ERROR - Customer name cannot be empty
+2026-05-26 21:33:33,392 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:33:33,392 - INFO - Reservation process finished
+2026-05-26 21:33:33,392 - INFO - Reservation confirmed for Juan
+2026-05-26 21:33:33,393 - INFO - Reservation process finished
+2026-05-26 21:33:33,393 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:33:33,393 - INFO - Reservation process finished
+2026-05-26 21:33:33,393 - ERROR - Hours must be greater than zero
+2026-05-26 21:33:33,393 - ERROR - Days must be greater than zero
+2026-05-26 21:33:33,394 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:33:33,394 - INFO - Reservation process finished
+2026-05-26 21:33:33,394 - ERROR - Error processing reservation
+2026-05-26 21:33:39,297 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:33:39,297 - ERROR - Customer name cannot be empty
+2026-05-26 21:33:39,298 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:33:39,298 - INFO - Reservation process finished
+2026-05-26 21:33:39,299 - INFO - Reservation confirmed for Juan
+2026-05-26 21:33:39,299 - INFO - Reservation process finished
+2026-05-26 21:33:39,299 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:33:39,299 - INFO - Reservation process finished
+2026-05-26 21:33:39,299 - ERROR - Hours must be greater than zero
+2026-05-26 21:33:39,300 - ERROR - Days must be greater than zero
+2026-05-26 21:33:39,300 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:33:39,300 - INFO - Reservation process finished
+2026-05-26 21:33:39,300 - ERROR - Error processing reservation
+2026-05-26 21:35:34,805 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:35:34,808 - ERROR - Customer name cannot be empty
+2026-05-26 21:35:34,809 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:35:34,809 - INFO - Reservation process finished
+2026-05-26 21:35:34,810 - INFO - Reservation confirmed for Juan
+2026-05-26 21:35:34,810 - INFO - Reservation process finished
+2026-05-26 21:35:34,810 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:35:34,811 - INFO - Reservation process finished
+2026-05-26 21:35:34,811 - ERROR - Hours must be greater than zero
+2026-05-26 21:35:34,811 - ERROR - Days must be greater than zero
+2026-05-26 21:35:34,811 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:35:34,812 - INFO - Reservation process finished
+2026-05-26 21:35:34,812 - ERROR - Error processing reservation
+2026-05-26 21:47:51,212 - ERROR - Customer ID must be greater than zero
+2026-05-26 21:47:51,213 - ERROR - Customer name cannot be empty
+2026-05-26 21:47:51,215 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:47:51,215 - INFO - Reservation process finished
+2026-05-26 21:47:51,219 - INFO - Reservation confirmed for Juan
+2026-05-26 21:47:51,220 - INFO - Reservation process finished
+2026-05-26 21:47:51,222 - INFO - Reservation confirmed for Melissa
+2026-05-26 21:47:51,223 - INFO - Reservation process finished
+2026-05-26 21:47:51,225 - ERROR - Hours must be greater than zero
+2026-05-26 21:47:51,228 - ERROR - Days must be greater than zero
+2026-05-26 21:47:51,230 - ERROR - Reservation error: Invalid duration
+2026-05-26 21:47:51,231 - INFO - Reservation process finished
+2026-05-26 21:47:51,231 - ERROR - Error processing reservation
